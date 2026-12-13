@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HR Analytics Dashboard</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6fa;
+  color: #202b3c;
+}
+header {
+  background: #172b4d;
+  color: white;
+  padding: 28px 7%;
+}
+header h1 { margin: 0 0 8px; }
+header p { margin: 0; color: #cbd5e1; }
+main { max-width: 1150px; margin: 35px auto; padding: 0 20px; }
+h2 { margin-top: 35px; }
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 18px;
+}
+.card, .panel {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 3px 14px #172b4d12;
+}
+.card p { color: #64748b; margin: 0 0 12px; }
+.card strong { font-size: 28px; color: #2563eb; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 18px;
+}
+.bar { margin: 18px 0; }
+.bar-label { display: flex; justify-content: space-between; margin-bottom: 7px; }
+.track { background: #e8edf5; height: 12px; border-radius: 10px; }
+.fill { background: #3976df; height: 12px; border-radius: 10px; }
+table { width: 100%; border-collapse: collapse; }
+td, th { padding: 12px; text-align: left; border-bottom: 1px solid #e5eaf1; }
+th { color: #64748b; }
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+.gallery img { width: 100%; border: 1px solid #e5eaf1; border-radius: 8px; }
+footer { text-align: center; padding: 25px; color: #64748b; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>HR Analytics Dashboard</h1>
+  <p>Human Resources & Recruitment Analysis | PostgreSQL Project</p>
+</header>
+
+<main>
+  <h2>Key Performance Indicators</h2>
+  <section class="cards">
+    <div class="card"><p>Total Employees</p><strong>7</strong></div>
+    <div class="card"><p>Total Applications</p><strong>7</strong></div>
+    <div class="card"><p>Interview Success Rate</p><strong>100%</strong></div>
+    <div class="card"><p>Employee Exit Percentage</p><strong>28.57%</strong></div>
+  </section>
+
+  <h2>Employee Distribution by Department</h2>
+  <section class="panel">
+    <div class="bar"><div class="bar-label"><span>Information Technology</span><b>3</b></div><div class="track"><div class="fill" style="width:100%"></div></div></div>
+    <div class="bar"><div class="bar-label"><span>Human Resources</span><b>2</b></div><div class="track"><div class="fill" style="width:66.7%"></div></div></div>
+    <div class="bar"><div class="bar-label"><span>Marketing</span><b>1</b></div><div class="track"><div class="fill" style="width:33.3%"></div></div></div>
+    <div class="bar"><div class="bar-label"><span>Finance</span><b>1</b></div><div class="track"><div class="fill" style="width:33.3%"></div></div></div>
+    <div class="bar"><div class="bar-label"><span>Operations</span><b>0</b></div><div class="track"><div class="fill" style="width:0%"></div></div></div>
+  </section>
+
+  <div class="grid">
+    <section>
+      <h2>Recruitment Sources</h2>
+      <div class="panel">
+        <table>
+          <tr><th>Source</th><th>Applications</th></tr>
+          <tr><td>LinkedIn</td><td>3</td></tr>
+          <tr><td>Company Website</td><td>2</td></tr>
+          <tr><td>Referral</td><td>1</td></tr>
+          <tr><td>Career Fair</td><td>1</td></tr>
+        </table>
+      </div>
+    </section>
+    <section>
+      <h2>Average Salary by Department</h2>
+      <div class="panel">
+        <table>
+          <tr><th>Department</th><th>Average Salary</th></tr>
+          <tr><td>IT</td><td>64,333.33</td></tr>
+          <tr><td>Finance</td><td>52,000.00</td></tr>
+          <tr><td>Marketing</td><td>45,000.00</td></tr>
+          <tr><td>HR</td><td>44,000.00</td></tr>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <h2>Recruitment Process Insights</h2>
+  <section class="cards">
+    <div class="card"><p>Average Time to Interview</p><strong>6.67 days</strong></div>
+    <div class="card"><p>Accepted Position</p><strong>Data Analyst</strong></div>
+  </section>
+
+  <h2>SQL Query Results</h2>
+  <section class="gallery">
+    <img src="employee_count_by_department.png" alt="Employee count by department">
+    <img src="average_salary_by_department.png" alt="Average salary by department">
+    <img src="applications_by_source.png" alt="Applications by source">
+    <img src="interview_success_rate.png" alt="Interview success rate">
+    <img src="employee_exit_percentage.png" alt="Employee exit percentage">
+    <img src="average_time_to_interview.png" alt="Average time to interview">
+    <img src="accepted_applicants_by_position.png" alt="Accepted applicants by position">
+  </section>
+</main>
+
+<footer>
+  HR Analytics & Recruitment Database · PostgreSQL · SQL
+  <br>Educational portfolio project using fictional sample data.
+</footer>
+
+</body>
+</html>

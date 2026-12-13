@@ -29,27 +29,30 @@ The database consists of seven relational tables:
 
 ## Project Structure
 
-```text
+
 HR-Analytics-Recruitment-Database/
 │
-├── database/
-│   ├── 01_create_tables.sql
-│   └── 02_sample_data.sql
+├── 01_basic_queries.sql
+├── 01_create_tables.sql
+├── 02_join_queries.sql
+├── 02_sample_data.sql
+├── 03_aggregation_queries.sql
+├── 04_hr_analytics.sql
 │
-├── queries/
-│   ├── 01_basic_queries.sql
-│   ├── 02_join_queries.sql
-│   ├── 03_aggregation_queries.sql
-│   └── 04_hr_analytics.sql
+├── Analysis_Results.md
+├── Database_Documentation.md
+├── ER_Diagram.md
+├── README.md
 │
-├── documentation/
-│   ├── Analysis_Results.md
-│   ├── Database_Documentation.md
-│   ├── ER_Diagram.md
-│   └── README.md
-│
-└── screenshots/
-```
+└── Screenshots/
+    ├── employee_count_by_department.png
+    ├── average_salary_by_department.png
+    ├── applications_by_source.png
+    ├── interview_success_rate.png
+    ├── employee_exit_percentage.png
+    ├── average_time_to_interview.png
+    └── accepted_applicants_by_position.png
+
 
 ## SQL Analysis
 
